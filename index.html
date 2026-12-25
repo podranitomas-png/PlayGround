@@ -29,8 +29,13 @@
 
   <section class="hud">
     <div class="speed"><strong id="speed">0</strong><small>KM/H</small></div>
-    <div class="stats"><span>₹ <b id="money">250</b></span><span>♥ <b id="hp">100</b>%</span><span>◈ <b id="playerCount">1</b></span></div>
+    <div class="stats"><span>₹ <b id="money">250</b></span><span>♥ <b id="hp">100</b>%</span><span>⚡ <b id="stamina">100</b></span><span id="wantedStars">☆☆☆☆☆</span><span>◈ <b id="playerCount">1</b></span></div>
   </section>
+
+  <button class="profile-rail" id="profileButton"><span>AR</span><small id="className">Tuk-Tuk Racer</small></button>
+  <aside class="rpg-strip" id="rpgStrip">
+    <div><small>DRIVING</small><b id="drivingStat">5</b></div><div><small>CHARISMA</small><b id="charismaStat">5</b></div><div><small>STREET CRED</small><b id="credStat">0</b></div>
+  </aside>
 
   <div class="minimap-label">SOUTH MUMBAI <b>●</b></div>
   <div class="radio"><span>♫</span><div><b>MONSOON DRIVE</b><small id="radioLabel">BOMBAY GROOVE · FM 98.4</small></div><button id="radioButton">Ⅱ</button></div>
@@ -82,9 +87,43 @@
       <h2>Pripoj sa<br><em>k priateľom.</em></h2>
       <p>Otvor túto stránku v ďalšej karte tohto prehliadača. Obe karty sa synchronizujú lokálne.</p>
       <div class="code-box"><small>KÓD KONVOJA</small><b id="convoyCode">INDIA-0000</b><button id="copyCode">KOPÍROVAŤ</button></div>
-      <label class="join"><span>Pripojiť kód</span><div><input id="joinCode" maxlength="10" placeholder="INDIA-1234"><button id="joinButton">PRIPOJIŤ</button></div></label>
+      <label class="join"><span>Pripojiť kód</span><div><input id="joinCode" maxlength="10" placeholder="INDIA-1234"><button id="joinButton">PRIPOJIŮ</button></div></label>
     </div>
   </aside>
+
+  <aside class="panel" id="characterPanel">
+    <div class="panel-inner">
+      <button class="close" data-close>×</button>
+      <small class="panel-label">POSTAVA</small>
+      <h2>Vyber<br><em>svoj štart.</em></h2>
+      <div class="class-grid" id="classGrid"></div>
+      <div class="rep-grid">
+        <div><span>Chai Cartel</span><b id="repChai">0</b></div><div><span>Metro Syndicate</span><b id="repMetro">0</b></div><div><span>Mumbai Police</span><b id="repPolice">0</b></div>
+      </div>
+    </div>
+  </aside>
+
+  <aside class="panel" id="inventoryPanel">
+    <div class="panel-inner">
+      <button class="close" data-close>×</button>
+      <small class="panel-label">INVENTÁR</small>
+      <h2>Taška<br><em>na cestách.</em></h2>
+      <div class="inventory-grid" id="inventoryGrid"></div>
+    </div>
+  </aside>
+
+  <aside class="panel" id="missionsPanel">
+    <div class="panel-inner">
+      <button class="close" data-close>×</button>
+      <small class="panel-label">MIESTNE ZÁKONY</small>
+      <h2>Úlohy<br><em>and hustles.</em></h2>
+      <button class="mission-option" data-mission="hot"><b>Misia 1 · Horúci čaj nepočká</b><small>Uncle Ravi · 3 termosky → Marine Drive</small></button>
+      <button class="mission-option" data-mission="night"><b>Misia 2 · Nočný zber</b><small>Priya · ukradnúť balík → garáž</small></button>
+      <button class="mission-option turf" id="turfButton"><b>BAZAAR TURF WAR</b><small id="turfText">Lokálny event · 90 sekúnd · 5 000 ₹</small></button>
+    </div>
+  </aside>
+
+  <nav class="side-tools"><button id="inventoryButton">▦<small>TAŠKA</small></button><button id="missionsButton">★<small>MISIE</small></button></nav>
 
   <div class="mission-complete" id="missionComplete"><small>PRÍBEH UKONČENÝ</small><b>Skvelá jazda, Arjun.</b><button id="continueButton">POKRAČOVAŤ ↗</button></div>
   <script src="game.js"></script>
